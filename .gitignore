@@ -1,0 +1,19 @@
+# Virtual environments
+new-env/
+tf-env/
+
+# Dataset
+MP_Data/
+
+# Logs
+Logs/
+
+# Model files
+*.h5
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
